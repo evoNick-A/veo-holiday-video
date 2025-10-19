@@ -1,0 +1,7 @@
+{
+  "name": "Veo Scene Creator",
+  "description": "Upload a picture, choose a theme, and generate a short video with a custom start and end scene using Gemini's Imagen and Veo models.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
